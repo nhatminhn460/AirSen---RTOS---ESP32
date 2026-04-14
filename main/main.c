@@ -1,16 +1,3 @@
-/**
- * @file main.c
- * @author Nguyen Nhu Hai Long ( @long27032002 )
- * @brief Main file of AirSENSE project
- * @version 0.1
- * @date 2023-01-04
- *
- * @copyright Copyright (c) 2023
- *
- */
-
-/*------------------------------------ INCLUDE LIBRARY ------------------------------------ */
-
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
