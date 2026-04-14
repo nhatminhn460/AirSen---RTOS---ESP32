@@ -1,13 +1,3 @@
-/**
- * @file DS3231Time.h
- * @author Nguyen Nhu Hai Long ( @long27032002 )
- * @brief All function for DS3231 RTC
- * @version 0.1
- * @date 2022-12-21
- * 
- * @copyright Copyright (c) 2022
- * 
- */
 #ifndef __DS3231TIME_H__
 #define __DS3231TIME_H__
 

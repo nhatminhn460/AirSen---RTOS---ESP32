@@ -1,11 +1,3 @@
-/**
- * @file sdcard.h
- * @author Nguyen Nhu Hai Long ( @long27032002 )
- * @brief 
- * @version 0.1
- * @date 2022-11-29
- * @copyright Copyright (c) 2022
- */
 #ifndef __SDCARD_H__
 #define __SDCARD_H__
 

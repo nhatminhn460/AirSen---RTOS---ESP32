@@ -1,13 +1,3 @@
-/**
- * @file bme280.h
- * @author Nguyen Nhu Hai Long ( @long27032002 )
- * @brief 
- * @version 0.1
- * @date 2023-01-09
- * 
- * @copyright Copyright (c) 2023
- * 
- */
 #ifndef __BME280_H__
 #define __BME280_H__
 

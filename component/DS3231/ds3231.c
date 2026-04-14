@@ -1,16 +1,3 @@
-/**
- * @file ds3231.c
- *
- * ESP-IDF driver for DS337 RTC and DS3231 high precision RTC module
- *
- * Ported from esp-open-rtos
- *
- * Copyright (C) 2015 Richard A Burton <richardaburton@gmail.com>\n
- * Copyright (C) 2016 Bhuvanchandra DV <bhuvanchandra.dv@gmail.com>\n
- * Copyright (C) 2018 Ruslan V. Uss <unclerus@gmail.com>
- *
- * MIT Licensed as described in the file LICENSE
- */
 #include "ds3231.h"
 #include <esp_err.h>
 
